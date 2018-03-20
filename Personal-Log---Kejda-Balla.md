@@ -1,0 +1,1 @@
+Welcome to Kejda's Personal Log!
