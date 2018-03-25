@@ -15,4 +15,4 @@ We elected the team captain (Sara Qirko).
 
 In order to increase the performance of our team, we discussed and agreed to set some ground rules.
 
-## Week 2 (05.03.2018 - 11.03.2018)
+## Week 1 (05.03.2018 - 11.03.2018)
