@@ -1,0 +1,1 @@
+Welcome to Sara's Personal Log!
