@@ -1,4 +1,11 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **WEEK 4**
+1. We started this week with a meeting, where Sara informed us about the file format and what she discussed with the client.
+2. In the second meeting we divided the tasks for the Requirement Specifications and I took Security.
+3. I worked on the Non Functional Requirements, more specific: Security.
+4. I read online about the pros and cons of using a PHP framework and especially the Symfony Framework, later in the future meeting I will discuss with the group members about it.
+5. I read the final document of the Requirements, as we all did to approve each other's work.
+6. I've also been thinking about the database organisation, but all I've done so far are drafts that I'm going to present at this week's meeting.
 # **WEEK 3**
 1. This week we had the topic presentation, done by our leader.
 2. After presentation we gathered to have a discussion for our next steps.
