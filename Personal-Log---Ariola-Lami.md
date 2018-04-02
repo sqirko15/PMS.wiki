@@ -1,4 +1,13 @@
 Welcome to Ariola's Personal Log!
+## **Week 4**
+* This week my team members and I discussed the client requirements and worked on the fist draft of the Requirements document.
+* Worked on the first draft of the "Requirements Specification":
+    * User Interface Requirements  - Based on the requirements of the client and on the sketches prepared by Sara i wrote the user interface requirements. Wrote a detailed description of the main interfaces that the application will have.
+    * Usability - Here i specified some properties that the application shall have such that:                     Learnability, Efficiency,  Memorability, Errors and Satisfaction.
+    * Performance -- Here i described the performance requirements of the application focusing on the Capacity Requirements and Availability Requirements. 
+    * Standards Compliance
+    * Portability
+* I have been thinking about the organization of the database.
 
 ## **Week 3**
 * The other members and I focused on collecting information about the polyclinics in Tirana.
