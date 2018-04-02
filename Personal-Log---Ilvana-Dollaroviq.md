@@ -1,5 +1,5 @@
 Welcome to Ilvana's Personal Log!
-# Week 3
+# Week 4
 * We had a meeting with the team members and Sara explained us what she had discussed with the client.
 * In the second meeting, we discussed about every topic of the Requirement Specifications.
 * I gave some ideas for Functional Requirements.
