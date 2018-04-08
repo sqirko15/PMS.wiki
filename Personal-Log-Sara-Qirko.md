@@ -1,4 +1,24 @@
 Welcome to Sara's Personal Log!
+# Week 5
+* I talked with the leader of the MMS group about the communicating channel that should be used between polyclinics and hospitals for exchanging patients' files. I had a meeting with my team to communicate them and discuss the idea that the other group suggested.
+* I worked on some sketches about receptionist’s page and functionalities:
+    * Log in page
+    * Receptionist's main page - containing links (buttons) to "My Profile", "Patient's List", "Doctors' List", "Add New Patient", "Add New Doctor", "Search Patient", "Search Doctor", "Change Password", "Log Out".
+    * My Profile - displaying personal information, profile picture and a button to be able to update the profile.
+    * Change Password
+    * Patients' List - a table showing all the patients of the polyclinic. For each patient the receptionist can view the full profile, update the profile, allow the patient's family doctor to create a medical visit, export the patient's information and delete that patient.
+    * Doctors' List - a table showing all the doctors of the polyclinic. Similar to the "Patients' List" view. For each doctor the receptionist can view the full profile, update the profile or delete that doctor.
+    * Patient's Full Profile - the view that contains the patient's personal information, the patient's profile picture and a button to show all the examination records of that patient.
+    * Patient's Examinations - the view that contains all the records of the patient.
+    * Doctor's Full Profile - the view that contains the doctor's personal information and the doctor's profile picture. Similar to "Patient's Full Profile" view.
+    * Update Patient's profile - a form with all the patient's information that the receptionist can change.
+    * Update Doctor's profile - a form with all the doctor's information that the receptionist can change. Similar to "Update Patient's Profile" view.
+    * Update My Profile - a form with all the receptionist's information that can be changed. Similar to "Update Patient's Profile" view.
+    * Add a New Patient - a form with all the patient's information that the receptionist has to fill at the moment a new patient becomes part of that polyclinic. 
+    * Add a New Doctor - a form with all the doctor's information that the receptionist has to fill at the moment a new doctor becomes part of that polyclinic. Similar to "Add a New Patient" view.
+    * Search a Patient - providing the name and/or surname of a patient, a table with all the results will be shown. The table will be similar to the one at "Patient's List" view.
+    * Search a Doctor - similar to "Search a Patient" view, providing the name and/or surname of a doctor, a table with all the results will be shown. The table will be similar to the one at "Doctor's List" view.
+
 # Week 4
 * I organized a meeting with the team members, to explain them everything that I discussed with the client.
 * I worked on first draft of "Requirements Specification":
