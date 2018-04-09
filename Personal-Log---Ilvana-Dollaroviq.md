@@ -1,15 +1,15 @@
 Welcome to Ilvana's Personal Log!
 
 # Week 5
-*We had a meeting where we discussed about the option to transfer a patient information and examinations from one clinic to another. We gave different ideas for a more efficient solution.
-*We had another meeting where I chose to work on sketches about doctor’s page and functionalities.
-*I worked on sketches about doctor’s page and functionalities and the sketches included:
-1.Doctors home page
-2.A page where the doctor can write the diagnose for the patient ( Create a visit page).
-3.View profile of patient page
-4.A page where the doctor can search patients. (View profile page)
-5.A page where the doctor can see the profiles and the examinations of all patients.
-6.Change password page
+* We had a meeting where we discussed about the option to transfer a patient information and examinations from one clinic to another. We gave different ideas for a more efficient solution.
+* We had another meeting where I chose to work on sketches about doctor’s page and functionalities.
+* I worked on sketches about doctor’s page and functionalities and the sketches included:
+1. Doctors home page
+2. A page where the doctor can write the diagnose for the patient ( Create a visit page).
+3. View profile of patient page
+4. A page where the doctor can search patients. (View profile page)
+5. A page where the doctor can see the profiles and the examinations of all patients.
+6. Change password page
 
 # Week 4
 * We had a meeting with the team members and Sara explained us what she had discussed with the client.
