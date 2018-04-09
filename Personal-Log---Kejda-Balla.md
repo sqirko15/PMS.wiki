@@ -1,4 +1,13 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **WEEK 5**
+1. We had a meeting to discuss further ideas and assign tasks.
+2. This week I worked on sketches of the patient page.
+3. The sketches included:
+   * Patient's profile page, with all his/her personal information.
+   * Patient's records of all examinations, where the patient can have a quick look on them or download it all.
+   * Change password page. (Patient can not change anything else by himself/herself)
+   * A contact page, where each patient can contact his/her family doctor.
+
 # **WEEK 4**
 1. We started this week with a meeting, where Sara informed us about the file format and what she discussed with the client.
 2. In the second meeting we divided the tasks for the Requirement Specifications and I took Security.
