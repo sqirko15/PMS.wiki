@@ -1,3 +1,11 @@
+## Week 5 (02.04.2018 - 08.04.2018)
+* We discussed about a possible communicating channel between polyclinics and hospitals, in order to transfer information of a patient who wants to change the polyclinic or go to a hospital for further examinations.
+* We worked on sketches:
+    * Ilvana Dollaroviq - sketches about doctor’s page and functionalities (home page, a page where the doctor can write the diagnose for a patient, a page where the doctor can see all his patients, view profile of patient, view examinations of patient, change password)
+    * Kejda Balla - sketches about patient's page and functionalities (profile page, a page for patient's records of all examinations, contact doctor, change password)
+    * Sara Qirko - sketches about receptionist's page and functionalities (Log in page, receptionist's main page, my profile, change password, patients' list, doctors' list, patient's full profile, patient's examinations, doctor;s full profile, update patient's profile, update doctor's profile, update my profile, add a new patient, add a new doctor, search a patient, search a doctor)
+* Ariola Lami started to work on user scenarios and use cases. She also double checked the sketches that the other members of the group made.
+
 ## Week 4 (26.03.2018 - 01.04.2018)
 * All members of the group worked on the first draft of "Requirements Specifications".
     * Ariola Lami: user interface requirements, usability, performance, standards compliance, portability
