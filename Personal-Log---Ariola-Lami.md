@@ -1,4 +1,12 @@
 Welcome to Ariola's Personal Log!
+
+## **Week 5**
+* This week my team members and I discussed about this week requirements. 
+* I was assigned to start preparing the user Scenarios 
+* I started by making a list of the user Scenarios 
+* Then I continued to develop the individual user Scenarios
+* Also I checked if the sketches prepared by my group members were as we discussed in the meeting   
+
 ## **Week 4**
 * This week my team members and I discussed the client requirements and worked on the fist draft of the Requirements document.
 * Worked on the first draft of the "Requirements Specification":
