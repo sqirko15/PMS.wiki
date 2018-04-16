@@ -1,4 +1,16 @@
 Welcome to Sara's Personal Log!
+# Week 6
+* I revised the first draft of requirements specification and I made some changes on almost every section, but mainly in:
+    * Product/Service Description
+    * User Characteristics
+    * Assumptions
+    * Constraints
+    * Dependencies
+    * Functional Requirements
+    * User Interface Requirements
+    * Operations
+* I revised and made the necessary changes on User Scenarios (by Ilvana Dollaroviq), Use Cases (by Kejda Balla) and Use Diagrams (by Ariola Lami).
+
 # Week 5
 * I talked with the leader of the MMS group about the communicating channel that should be used between polyclinics and hospitals for exchanging patients' files. I had a meeting with my team to communicate them and discuss the idea that the other group suggested.
 * I worked on some sketches about receptionist’s page and functionalities:
