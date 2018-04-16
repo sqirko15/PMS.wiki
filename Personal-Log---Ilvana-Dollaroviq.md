@@ -1,4 +1,10 @@
 Welcome to Ilvana's Personal Log!
+# Week 6
+* We had a meeting where we separated the tasks for this week's draft. 
+* I worked on User Scenarios which included:
+1. User Scenarios list
+2. User Scenarios extended
+
 
 # Week 5
 * We had a meeting where we discussed about the option to transfer a patient information and examinations from one clinic to another. We gave different ideas for a more efficient solution.
