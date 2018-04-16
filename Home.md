@@ -1,3 +1,11 @@
+## Week 6 (09.04.2018 - 15.04.2018)
+* This week we worked on Software Design/Diagrams:
+    * Ariola Lami worked on Use Diagrams
+    * Ilvana Dollaroviq worked on User Scenarios (User Scenarios List and User Scenarios Extended)
+    * Kejda Balla worked on Use Cases
+    * Sara Qirko revised the above sections and made the necessary changes
+* Sara Qirko revised the first draft of requirements specifications and made changes on almost every section, but mainly in: Product/Service Description, User Characteristics, Assumptions, Constraints, Dependencies, Functional Requirements and User Interface Requirements.
+
 ## Week 5 (02.04.2018 - 08.04.2018)
 * We discussed about a possible communicating channel between polyclinics and hospitals, in order to transfer information of a patient who wants to change the polyclinic or go to a hospital for further examinations.
 * We worked on sketches:
