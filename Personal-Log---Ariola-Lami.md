@@ -3,7 +3,6 @@ Welcome to Ariola's Personal Log!
 * On the group meeting we discussed about what we had done so far and separated the tasks
 * I chose to work on the Use Diagrams
 * Based on the User Scenarios and Use Cases I worked on creating the Use Diagrams
-* Finally after Sara's revision I worked on checking the formatting and printing the material
 
 ## **Week 5**
 * This week my team members and I discussed about this week requirements. 
