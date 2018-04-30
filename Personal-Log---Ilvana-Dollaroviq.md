@@ -1,4 +1,12 @@
 Welcome to Ilvana's Personal Log!
+# Week 8
+Midterm's week
+
+
+# Week 7
+* The team of MMS made a decision about patients information exchange between PMS and MMS. Because of this decision, we have to make some changes in the project since the receptionist has to have an account in MMS.
+I searched for the changes that I would have to make in user scenarios and use cases, in order to adapt the two projects. 
+
 # Week 6
 * We had a meeting where we separated the tasks for this week's draft. 
 * I worked on User Scenarios which included:
