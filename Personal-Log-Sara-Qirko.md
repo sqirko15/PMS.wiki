@@ -1,4 +1,10 @@
 Welcome to Sara's Personal Log!
+# Week 8
+Midterms week
+
+# Week 7
+* In collaboration with the other group (Medical Management System - hospitals), we decided how we will exchange personal information and medical records of a specific patient between polyclinics and hospitals; therefore we had to make some changes on User Scenarios, Use Cases and Use Diagrams. I revised and made the necessary changes on User Scenarios (by Ilvana Dollaroviq), Use Cases (by Kejda Balla) and Use Diagrams (by Ariola Lami).
+
 # Week 6
 * I revised the first draft of requirements specification and I made some changes on almost every section, but mainly in:
     * Product/Service Description
