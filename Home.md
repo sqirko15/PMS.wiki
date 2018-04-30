@@ -1,3 +1,13 @@
+## Week 7 (23.04.2018 - 29.04.2018)
+Midterms week
+
+## Week 7 (16.04.2018 - 22.04.2018)
+* In collaboration with the other group (Medical Management System - hospitals), we decided how we will exchange personal information and medical records of a specific patient between polyclinics and hospitals; therefore we had to make some changes on User Scenarios, Use Cases and Use Diagrams.
+    * Ariola Lami revised Use Diagrams
+    * Ilvana Dollaroviq revised User Scenarios (User Scenarios List and User Scenarios Extended)
+    * Kejda Balla revised Use Cases
+    * Sara Qirko revised the above sections and made the necessary changes
+
 ## Week 6 (09.04.2018 - 15.04.2018)
 * This week we worked on Software Design/Diagrams:
     * Ariola Lami worked on Use Diagrams
