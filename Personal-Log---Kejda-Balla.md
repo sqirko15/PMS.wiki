@@ -1,7 +1,11 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **Week 8**
+Midterm week
+# **Week 7**
+1. I did some corrections on the use cases, based on the meeting we had and the problems we had to deal with.
 # **Week 6**
 1. We had a meeting to assign tasks and I chose to work on user cases.
-2. All week long I have been working on the user cases based on the scenarios we discussed earlier.
+2. All week long I have been working on the use cases based on the scenarios we discussed earlier.
 # **Week 5**
 1. We had a meeting to discuss further ideas and assign tasks.
 2. This week I worked on sketches of the patient page.
