@@ -1,4 +1,11 @@
 Welcome to Ariola's Personal Log!
+## **Week 8 - Midterm Week**
+This week we had midterm exams so I did not work on the project.
+
+## **Week 7**
+* I revised the use case diagrams i had done for the second draft of requirements document
+* I changed all the schemas as I had to do them again using draw.io 
+
 ## **Week 6**
 * On the group meeting we discussed about what we had done so far and separated the tasks
 * I chose to work on the Use Diagrams
