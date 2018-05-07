@@ -1,5 +1,13 @@
+## Week 9 (30.04.2018 - 06.05.2018)
+* This week we have been working on Software Design/Diagrams. More specifically:
+    * Ariola Lami has been working on Sequence Diagrams
+    * Ilvana Dollaroviq has been working on Collaboration Diagrams
+    * Kejda Balla has been working on State Diagrams
+    * Sara Qirko has been working on Activity Diagrams
+* We have also been discussing about the Class Diagram.
+
 ## Week 8 (23.04.2018 - 29.04.2018)
-Midterms week
+Midterm exams
 
 ## Week 7 (16.04.2018 - 22.04.2018)
 * In collaboration with the other group (Medical Management System - hospitals), we decided how we will exchange personal information and medical records of a specific patient between polyclinics and hospitals; therefore we had to make some changes on User Scenarios, Use Cases and Use Diagrams.
