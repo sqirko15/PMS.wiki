@@ -1,4 +1,8 @@
 Welcome to Ilvana's Personal Log!
+# Week 9
+* We had a meeting where we separated the tasks for next week and I chose to work on Collaboration Diagrams. 
+* I started working on Collaboration Diagrams.
+
 # Week 8
 Midterm's week
 
