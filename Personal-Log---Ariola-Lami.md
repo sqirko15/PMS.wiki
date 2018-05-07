@@ -1,4 +1,8 @@
 Welcome to Ariola's Personal Log!
+## **Week 9**
+* Based on the decisions from the group meeting I was assigned to work on sequence diagrams.
+* I started working on the sequence diagrams. 
+
 ## **Week 8 - Midterm Week**
 This week we had midterm exams so I did not work on the project.
 
