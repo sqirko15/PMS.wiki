@@ -1,4 +1,7 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **Week 9**
+1. We had a meeting to assign tasks and I chose to work on state diagrams.
+2. I started the work on states and will continue until next week.
 # **Week 8**
 Midterm week
 # **Week 7**
