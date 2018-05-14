@@ -1,7 +1,7 @@
 Welcome to Ilvana's Personal Log!
 # Week 10
 * We had a meeting, where I decided to work on Data Flow Diagram.
-* I have been working on Collaboration Diagrams and Data Flow Diagram.
+* I finished working on Collaboration Diagrams and Data Flow Diagram.
 
 # Week 9
 * We had a meeting where we separated the tasks which have to be finished next week and I chose to work on Collaboration Diagrams. 
