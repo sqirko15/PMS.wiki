@@ -1,4 +1,10 @@
 Welcome to Ariola's Personal Log!
+## **Week 10**
+* I have been working on:
+     * Sequence diagrams 
+     * Class diagram
+* I have also revised and proposed changes on the diagrams the other group members worked on. 
+
 ## **Week 9**
 * Based on the decisions from the group meeting I was assigned to work on sequence diagrams.
 * I started working on the sequence diagrams. 
