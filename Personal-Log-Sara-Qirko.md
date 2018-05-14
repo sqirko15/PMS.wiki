@@ -1,4 +1,15 @@
 Welcome to Sara's Personal Log!
+# Week 10
+* I have been working on:
+    * Activity Diagrams - add new doctor, add new patient, change password, contact doctor, create visit, delete doctor, delete patient, doctor downloads patient's examinations, doctor searches patient, patient downloads his examinations, receptionist downloads patient's examinations, receptionist searches doctor, receptionist searches patient, update doctor, update patient, user logs in.
+    * Entity Relation Diagram
+    * Data Flow Diagram
+* I have also revised and proposed some changes on the following diagrams that had been worked by other members of the group:
+    * State Diagrams
+    * Sequence Diagrams
+    * Collaboration Diagrams
+
+
 # Week 9
 * Based on User Scenarios and Use Cases that we had done, I have been working on Activity Diagrams.
 * I have also been thinking about the Class Diagram and the organisation of the database.
