@@ -1,7 +1,7 @@
 ###   _Welcome to Kejda's Personal Log!_
 # **Week 10**
 1. We had a meeting to discuss the diagrams and make some changes.
-2. I finished my work on state diagrams.
+2. I finished my work on state diagrams and class diagrams.
 # **Week 9**
 1. We had a meeting to assign tasks and I chose to work on state diagrams.
 2. I started the work on states and will continue until next week.
