@@ -1,3 +1,11 @@
+## Week 10 (07.05.2018 - 13.05.2018)
+* This week we have been working on Software Design/Diagrams. More specifically:
+    * Ariola Lami has been working on Sequence Diagrams and Class Diagram.
+    * Ilvana Dollaroviq has been working on Collaboration Diagrams and Data Flow Diagram.
+    * Kejda Balla has been working on State Diagrams and Class Diagram.
+    * Sara Qirko has been working on Activity Diagrams, Entity Relation Diagram and Data Flow Diagram.
+* We have exchanged with each other the diagrams we had been working on, in order to check each other's work and make the necessary changes.
+
 ## Week 9 (30.04.2018 - 06.05.2018)
 * This week we have been working on Software Design/Diagrams. More specifically:
     * Ariola Lami has been working on Sequence Diagrams
