@@ -1,4 +1,9 @@
 Welcome to Ilvana's Personal Log!
+
+# Week 11
+* I made some changes on the diagrams I had been working on last week.
+* I started coding the doctor's view.
+
 # Week 10
 * We had a meeting, where I decided to work on Data Flow Diagram.
 * I finished working on Collaboration Diagrams and Data Flow Diagram.
