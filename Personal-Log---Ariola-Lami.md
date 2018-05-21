@@ -1,4 +1,12 @@
 Welcome to Ariola's Personal Log!
+
+## **Week 11**
+* I have been working on revising and making appropriate modifications on the following diagrams:
+     * Use Case diagrams 
+     * Sequence diagrams 
+     * Class diagram
+* I started working on writing the code for the receptionist user.
+
 ## **Week 10**
 * I have been working on:
      * Sequence diagrams 
