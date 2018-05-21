@@ -1,3 +1,12 @@
+## Week 11 (14.05.2018 - 20.05.2018)
+* We have decided to add some new functionalities in our software system.
+* We have been revising and making the necessary changes in some of the software diagrams.
+* We have started coding. More specifically:
+    * Ariola Lami has started coding the receptionist's view.
+    * Ilvana Dollaroviq has started coding the doctor's view.
+    * Kejda balla has started working on front-end design.
+    * Sara Qirko has started coding the patient's view.
+
 ## Week 10 (07.05.2018 - 13.05.2018)
 * This week we have been working on Software Design/Diagrams. More specifically:
     * Ariola Lami has been working on Sequence Diagrams and Class Diagram.
