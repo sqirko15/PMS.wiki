@@ -1,4 +1,11 @@
 Welcome to Sara's Personal Log!
+# Week 11
+* I have revised and made the necessary changes on some of the diagrams:
+    * Activity Diagrams
+    * Entity Relation Diagram
+    * Data Flow Diagrams
+* I have started coding the patient's view.
+
 # Week 10
 * I have been working on:
     * Activity Diagrams - add new doctor, add new patient, change password, contact doctor, create visit, delete doctor, delete patient, doctor downloads patient's examinations, doctor searches patient, patient downloads his examinations, receptionist downloads patient's examinations, receptionist searches doctor, receptionist searches patient, update doctor, update patient, user logs in.
