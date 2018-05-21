@@ -1,7 +1,7 @@
 ###   _Welcome to Kejda's Personal Log!_
 # **Week 11**
 1. We had a meeting to discuss some changes on diagrams.
-2. I started coding the front-end.
+2. I started coding the front-end design.
 # **Week 10**
 1. We had a meeting to discuss the diagrams and make some changes.
 2. I finished my work on state diagrams and class diagrams.
