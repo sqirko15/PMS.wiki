@@ -1,4 +1,7 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **Week 12**
+1.I have been working on the front-end design also assembling code from the other members and adapting it to the template.
+2. 
 # **Week 11**
 1. We had a meeting to discuss some changes on diagrams.
 2. I started coding the front-end design.
