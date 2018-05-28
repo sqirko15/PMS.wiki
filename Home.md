@@ -1,10 +1,23 @@
+## Week 12 (21.05.2018 - 27.05.2018)
+* We have continued with code implementation. More specifically:
+    * Ariola Lami has continued with the implementation of the receptionist's view.
+    * Ilvana Dollaroviq has continued with the implementation of the doctor's view.
+    * Kejda Balla has been working on front-end design.
+    * Sara Qirko has continued with the implementation of the patient's view.
+* We have helped each other when facing difficulties.
+* We have been revising and making the necessary changes in some of the software diagrams:
+    * Sara Qirko - Use Case Diagrams, State Diagrams
+    * Ariola Lami - Class Diagrams, Object Diagrams
+* Sara Qirko - slight changes on non-functional requirements and implementation techniques.
+* Ilvana Dollaroviq - Detailed Designs
+
 ## Week 11 (14.05.2018 - 20.05.2018)
 * We have decided to add some new functionalities in our software system.
 * We have been revising and making the necessary changes in some of the software diagrams.
 * We have started coding. More specifically:
     * Ariola Lami has started coding the receptionist's view.
     * Ilvana Dollaroviq has started coding the doctor's view.
-    * Kejda balla has started working on front-end design.
+    * Kejda Balla has started working on front-end design.
     * Sara Qirko has started coding the patient's view.
 
 ## Week 10 (07.05.2018 - 13.05.2018)
