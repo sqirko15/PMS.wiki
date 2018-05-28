@@ -1,5 +1,12 @@
 Welcome to Ariola's Personal Log!
 
+## **Week 12**
+* I am working on writing the code for the user: receptionist
+* I have revised and tested the functionality of the already developed system modules.
+* I have been working on revising and making appropriate modifications on the following diagrams:
+     * Class Diagram
+     * Object Diagram 
+
 ## **Week 11**
 * I have been working on revising and making appropriate modifications on the following diagrams:
      * Use Case diagrams 
