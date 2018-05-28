@@ -1,4 +1,13 @@
 Welcome to Sara's Personal Log!
+# Week 12
+* I have revised and made the necessary changes on some of the diagrams:
+    * Use Case Diagrams
+    * State Diagrams
+* I have made some slight changes on the non-functional requirements.
+* I have written briefly about the implementation technology.
+* I have been working on coding the patient's view.
+* I have helped the other members of the group with difficulties they have faced during their work on receptionist's and doctor's functionalities.
+
 # Week 11
 * I have revised and made the necessary changes on some of the diagrams:
     * Activity Diagrams
