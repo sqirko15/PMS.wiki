@@ -1,4 +1,10 @@
 Welcome to Ilvana's Personal Log!
+# Week 12
+* I am working on writing the code for the user: doctor
+* I have revised and tested the functionality 
+* I finished working on detailed design. 
+
+
 
 # Week 11
 * I made some changes on the diagrams I had been working on last week.
