@@ -1,5 +1,12 @@
 Welcome to Ariola's Personal Log!
 
+## **Week 13**
+* I have worked with Sara to develop Deployment Diagram and Component Diagrams
+* I have revised the requirements document.
+* Finished writing the code for the receptionist
+* Tested the web-page in general for bugs after publishing at university's server
+* Prepared for the presentation
+
 ## **Week 12**
 * I am working on writing the code for the user: receptionist
 * I have revised and tested the functionality of the already developed system modules.
