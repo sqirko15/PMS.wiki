@@ -1,4 +1,13 @@
 Welcome to Sara's Personal Log!
+# Week 13
+* I have worked on:
+    * Component Diagram
+    * Deployment Diagram
+* I have worked on "Implementation Technology" and "Project Planning" chapters in the "Requirements Specification" document. 
+* I have revised the whole "Requirements Specification" document and I have made the necessary changes.
+* I have helped with the problems that had arisen during the coding of the doctor’s and receptionist’s accounts.
+* I have tested the functionalities of the final Web Application.
+
 # Week 12
 * I have revised and made the necessary changes on some of the diagrams:
     * Use Case Diagrams
