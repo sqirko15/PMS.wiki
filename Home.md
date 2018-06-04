@@ -1,3 +1,16 @@
+## Week 13 (28.05.2018 - 05.05.2018)
+* We have finished code implementation. More specifically:
+    * Ariola Lami has continued with the implementation of the receptionist's view.
+    * Ilvana Dollaroviq has continued with the implementation of the doctor's view.
+    * Kejda Balla has been working on front-end design.
+    * Sara Qirko has been helping with the implementation of the receptionist's view and doctor's view.
+* We have helped each other when facing difficulties.
+* We have been revising and making the necessary changes in some of the software diagrams:
+    * Sara Qirko with the help of Ariola Lami - Component Diagrams, Deployment Diagrams
+* Sara Qirko - has been working on "Implementation Technology" and "Project Planning" chapters in the "Requirements Specification" document.
+* We have finished and double checked the "Requirements Specification" document.
+* We have been testing the funcionalities of the Web Page after publishing it at university's server.
+
 ## Week 12 (21.05.2018 - 27.05.2018)
 * We have continued with code implementation. More specifically:
     * Ariola Lami has continued with the implementation of the receptionist's view.
