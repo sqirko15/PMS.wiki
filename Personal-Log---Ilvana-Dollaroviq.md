@@ -1,4 +1,9 @@
 Welcome to Ilvana's Personal Log!
+# Week13
+* I finished writing the code for the doctor.
+* I tested the functionality of our web page if everything was working before posting it in our university's server. 
+* I revised the document for some final changes
+
 # Week 12
 * I am working on writing the code for the user: doctor
 * I have revised and tested the functionality 
