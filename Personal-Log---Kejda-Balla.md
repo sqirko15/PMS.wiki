@@ -1,4 +1,7 @@
 ###   _Welcome to Kejda's Personal Log!_
+# **Week 13**
+1. I worked with the front-end code, assembling code from each member and adapting.
+2. After placing the codes on the template, I made the necessary changes and tested the program page by page.
 # **Week 12**
 1. I have been working on the front-end design also assembling code from the other members and adapting it to the template.
 # **Week 11**
